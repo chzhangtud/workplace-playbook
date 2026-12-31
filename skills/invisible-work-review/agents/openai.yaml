@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workplace Playbook · Preventive work review"
+  short_description: "Document prevention, maintenance and unrecorded support"
+  default_prompt: "Use $invisible-work-review to document prevention, maintenance and unrecorded support and suggest a next step."

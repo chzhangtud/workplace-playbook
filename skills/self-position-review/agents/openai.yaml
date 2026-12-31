@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workplace Playbook · Review my own commitments"
+  short_description: "Test your own commitments and the risks of a proposed reply"
+  default_prompt: "Use $self-position-review to test your own commitments and the risks of a proposed reply and suggest a next step."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "清朗职场 · 职责与机会变化"
+  short_description: "被边缘化、权限减少、逐渐没项目、被要求交接，核对依据并给出下一步建议"
+  default_prompt: "请用 $workplace-marginalization-review 做职责与机会变化，说明依据和可行的下一步。"

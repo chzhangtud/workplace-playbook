@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workplace Playbook · Role and opportunity changes"
+  short_description: "Assess shrinking access, project scope and decision rights"
+  default_prompt: "Use $workplace-marginalization-review to assess shrinking access, project scope and decision rights and suggest a next step."

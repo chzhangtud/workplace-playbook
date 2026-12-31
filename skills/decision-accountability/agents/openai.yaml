@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workplace Playbook · Decision authority review"
+  short_description: "Trace approval scope, risk acceptance and execution rights"
+  default_prompt: "Use $decision-accountability to trace approval scope, risk acceptance and execution rights and suggest a next step."

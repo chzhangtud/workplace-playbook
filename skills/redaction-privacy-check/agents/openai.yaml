@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workplace Playbook · Disclosure and redaction"
+  short_description: "Minimize workplace evidence before upload or redistribution"
+  default_prompt: "Use $redaction-privacy-check to minimize workplace evidence before upload or redistribution and suggest a next step."

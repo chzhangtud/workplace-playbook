@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workplace Playbook · Scope and handoff review"
+  short_description: "Trace recurring favors, changed requirements and handoffs"
+  default_prompt: "Use $responsibility-dumping-review to trace recurring favors, changed requirements and handoffs and suggest a next step."

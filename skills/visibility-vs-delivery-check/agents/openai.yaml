@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workplace Playbook · Visibility and delivery"
+  short_description: "Check weekly updates against changes in blockers and outcomes"
+  default_prompt: "Use $visibility-vs-delivery-check to check weekly updates against changes in blockers and outcomes and suggest a next step."

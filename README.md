@@ -12,6 +12,7 @@
 </p>
 
 <p align="center">
+  <a href="#skills">All skills</a> ·
   <a href="#start">🚀 Quick start</a> ·
   <a href="examples/narrative.md">💬 Case files</a> ·
   <a href="evals/checks.md">🧪 Evaluations</a> ·
@@ -56,6 +57,45 @@ The promotion panel takes merged PRs only. **You dread a side-by-side diff. Almo
 
 [Build a defensible self-review from one design decision →](examples/credit.md) · [Open the skill](skills/credit-and-blame-audit/SKILL.md)
 
+<a id="skills"></a>
+
+## Find a skill
+
+**Unsure what kind of issue you have or which skill to use?** Try the [Workplace skill finder](skills/workplace-skill-finder/SKILL.md) with a short redacted description.
+
+> $workplace-skill-finder I covered three shifts and now I’m on the rota every Friday. What kind of issue is this and which skill fits?
+
+For a full review of a mixed case, start with [Workplace situation review](skills/workplace-situation-review/SKILL.md) with redacted excerpts. Before sharing, try [Disclosure and redaction](skills/redaction-privacy-check/SKILL.md).
+
+| Question | Skill |
+|---|---|
+| Did the account change? | [Narrative review](skills/narrative-manipulation-detection/SKILL.md) |
+| Who designed, recovered or missed a commitment? | [Credit and blame](skills/credit-and-blame-audit/SKILL.md) |
+| Map team decisions, execution, coordination and risk warnings | [Team contribution matrix](skills/actual-contribution-audit/SKILL.md) |
+| Check weekly updates against changes in blockers and outcomes | [Visibility and delivery](skills/visibility-vs-delivery-check/SKILL.md) |
+| Draft a clarification, scope negotiation or written follow-up | [Workplace reply drafting](skills/workplace-response/SKILL.md) |
+| Test your own commitments and the risks of a proposed reply | [Review my own commitments](skills/self-position-review/SKILL.md) |
+| Trace approval scope, risk acceptance and execution rights | [Decision authority review](skills/decision-accountability/SKILL.md) |
+| Document prevention, maintenance and unrecorded support | [Preventive work review](skills/invisible-work-review/SKILL.md) |
+| Check generated work against acceptance and downstream labor | [AI handoff quality review](skills/workslop-review/SKILL.md) |
+| Trace recurring favors, changed requirements and handoffs | [Scope and handoff review](skills/responsibility-dumping-review/SKILL.md) |
+| Audit opportunity allocation and team evidence gaps | [Management blind spots](skills/management-blind-spot-review/SKILL.md) |
+| Assess shrinking access, project scope and decision rights | [Role and opportunity changes](skills/workplace-marginalization-review/SKILL.md) |
+
+## More engineering comics
+
+### [03 · Which call unlocked the migration?](examples/engineering.md#03-progress)
+
+![A coordinator announces a breakthrough. Qing asks when access opened.](comics/en/03-progress.png)
+
+### [04 · What did you do all year?](examples/engineering.md#04-prevention)
+
+![A manager sees a flat chart. Qing unfolds the earlier queue spikes.](comics/en/04-prevention.png)
+
+### [05 · Five minutes to draft, three days to check](examples/engineering.md#05-rework)
+
+![The author celebrates a fast patch. Qing finds duplicate ledger entries.](comics/en/05-rework.png)
+
 <a id="start"></a>
 
 ## Quick start
@@ -63,10 +103,11 @@ The promotion panel takes merged PRs only. **You dread a side-by-side diff. Almo
 English is the default. Ask in Chinese for a Simplified Chinese response, or request either language explicitly.
 
 1. **Try a case here.** Open this repository in an assistant that reads [AGENTS.md](AGENTS.md). Paste the first chat block from the [failover case](examples/narrative.md).
-2. **Install a skill separately.** Copy either complete folder under [skills](skills/) into your host’s skill directory, such as `~/.codex/skills/` in this setup. Keep the folder name and start a new session. Both languages share one skill ID.
+2. **Install a skill separately.** Copy any complete folder under [skills](skills/) into your host’s skill directory, such as `~/.codex/skills/` in this setup. Keep the folder name and start a new session. Both languages share one skill ID.
 3. **Use a chat client.** Paste the skill instructions and then the redacted material. Keep message order, timestamps and version IDs. Attachment support depends on the client.
 
 ```text
+$workplace-situation-review What can I verify in this thread and how should I respond?
 $narrative-manipulation-detection I flagged a bug and my colleague presented my fix as theirs. Check the thread and draft a reply.
 $credit-and-blame-audit I’m the lead. The prototype closed and the code was rewritten. What credit can I substantiate for each engineer?
 ```

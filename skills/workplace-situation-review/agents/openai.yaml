@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workplace Playbook · Workplace situation review"
+  short_description: "Turn a mixed workplace story into one evidence-based next step"
+  default_prompt: "Use $workplace-situation-review to turn a mixed workplace story into one evidence-based next step and suggest a next step."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workplace Playbook · Skill finder"
+  short_description: "Identify the issue and choose a workplace skill"
+  default_prompt: "Use $workplace-skill-finder to identify my likely workplace issue and recommend one skill with a starter prompt."

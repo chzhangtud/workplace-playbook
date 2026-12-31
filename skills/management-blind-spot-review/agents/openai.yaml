@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workplace Playbook · Management blind spots"
+  short_description: "Audit opportunity allocation and team evidence gaps"
+  default_prompt: "Use $management-blind-spot-review to audit opportunity allocation and team evidence gaps and suggest a next step."

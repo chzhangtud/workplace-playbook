@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workplace Playbook · AI handoff quality review"
+  short_description: "Check generated work against acceptance and downstream labor"
+  default_prompt: "Use $workslop-review to check generated work against acceptance and downstream labor and suggest a next step."

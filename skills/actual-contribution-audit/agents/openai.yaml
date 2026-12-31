@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workplace Playbook · Team contribution matrix"
+  short_description: "Map team decisions, execution, coordination and risk warnings"
+  default_prompt: "Use $actual-contribution-audit to map team decisions, execution, coordination and risk warnings and suggest a next step."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workplace Playbook · Workplace reply drafting"
+  short_description: "Draft a clarification, scope negotiation or written follow-up"
+  default_prompt: "Use $workplace-response to draft a clarification, scope negotiation or written follow-up and suggest a next step."

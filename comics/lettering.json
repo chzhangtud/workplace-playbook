@@ -165,6 +165,78 @@
         "en": "Load test support: Qing",
         "zh-CN": "协助压测：小晴"
       }
+    ],
+    "03-progress": [
+      {
+        "x": 441,
+        "y": 167,
+        "width": 615,
+        "height": 139,
+        "maxSize": 58,
+        "angle": 0,
+        "color": "#162D42",
+        "en": "I kept everyone on it.|We finally broke through!",
+        "zh-CN": "我催了一整天，|迁移终于有突破了！"
+      },
+      {
+        "x": 1330,
+        "y": 167,
+        "width": 615,
+        "height": 139,
+        "maxSize": 58,
+        "angle": 0,
+        "color": "#162D42",
+        "en": "Which call got us|database access?",
+        "zh-CN": "哪次沟通帮我们|开通了数据库权限？"
+      }
+    ],
+    "04-prevention": [
+      {
+        "x": 441,
+        "y": 151,
+        "width": 615,
+        "height": 139,
+        "maxSize": 58,
+        "angle": 0,
+        "color": "#162D42",
+        "en": "It?s been quiet all year.|What did you work on?",
+        "zh-CN": "系统一直挺稳的，|你今年主要做了什么？"
+      },
+      {
+        "x": 1330,
+        "y": 151,
+        "width": 615,
+        "height": 139,
+        "maxSize": 58,
+        "angle": 0,
+        "color": "#162D42",
+        "en": "Here?s what happened|in the first rehearsal.",
+        "zh-CN": "您看，这是第一次|压测时的队列。"
+      }
+    ],
+    "05-rework": [
+      {
+        "x": 441,
+        "y": 151,
+        "width": 615,
+        "height": 139,
+        "maxSize": 58,
+        "angle": 0,
+        "color": "#162D42",
+        "en": "AI wrote the patch|in five minutes!",
+        "zh-CN": "AI 五分钟就把|补丁写完了！"
+      },
+      {
+        "x": 1330,
+        "y": 151,
+        "width": 615,
+        "height": 139,
+        "maxSize": 58,
+        "angle": 0,
+        "color": "#162D42",
+        "en": "Day three. One refund,|two ledger entries.",
+        "zh-CN": "第三天了。同一笔退款，|还是入了两次账。"
+      }
     ]
   }
 }

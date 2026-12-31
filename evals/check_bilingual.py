@@ -58,6 +58,13 @@ def main():
         for name in ("openai.yaml", "openai.zh-CN.yaml"):
             meta = skill / "agents" / name
             require(meta.is_file() and "$" + skill.name in read(meta), f"Check {meta}")
+    skills = ROOT / "skills"
+    finder = skills / "workplace-skill-finder"
+    targets = {p.parent.name for p in skills.glob("*/SKILL.md") if p.parent != finder}
+    for guide in (finder / "SKILL.md", finder / "SKILL.zh-CN.md"):
+        routes = re.findall(r"^\| .*?\| \$([a-z0-9-]+) \|$", read(guide), re.M)
+        require(sorted(routes) == sorted(targets),
+                f"{guide}: list each other skill exactly once, check {set(routes) ^ targets}")
     for page in sorted(pages):
         check_pair(page)
     check_links(ROOT / "AGENTS.md")

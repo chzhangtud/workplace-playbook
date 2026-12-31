@@ -1,0 +1,4 @@
+interface:
+  display_name: "清朗职场 · 职责转移核查"
+  short_description: "顺手帮忙、长期兜底、职责转移、验收漂移，核对依据并给出下一步建议"
+  default_prompt: "请用 $responsibility-dumping-review 做职责转移核查，说明依据和可行的下一步。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "清朗职场 · 职场情境复盘"
+  short_description: "帮我看看职场对话、发生了什么、下一步怎么办，核对依据并给出下一步建议"
+  default_prompt: "请用 $workplace-situation-review 做职场情境复盘，说明依据和可行的下一步。"
