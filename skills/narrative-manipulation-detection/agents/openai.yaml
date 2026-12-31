@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workplace Playbook · Narrative review"
+  short_description: "Trace changes in a technical claim and draft a response"
+  default_prompt: "Use $narrative-manipulation-detection to check how attribution changed in this engineering thread and draft responses for the engineer and the lead."

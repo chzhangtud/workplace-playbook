@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workplace Playbook · Credit and blame review"
+  short_description: "Separate design, delivery, decisions and unverified claims"
+  default_prompt: "Use $credit-and-blame-audit to review this project and distinguish documented contributions from unresolved responsibility."
