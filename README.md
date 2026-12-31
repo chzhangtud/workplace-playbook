@@ -1,6 +1,6 @@
 <h1 align="center">🧭 The Workplace Playbook</h1>
 
-<p align="center"><strong>Use the engineering record to check a claim, defend your work, and give credit where it’s due.</strong></p>
+<p align="center"><strong>Check the facts, make contributions visible and decide what to say next.</strong></p>
 
 <p align="center"><strong>English</strong> &nbsp;|&nbsp; <a href="README.zh-CN.md">简体中文</a></p>
 
@@ -16,6 +16,7 @@
   <a href="#start">🚀 Quick start</a> ·
   <a href="examples/narrative.md">💬 Case files</a> ·
   <a href="evals/checks.md">🧪 Evaluations</a> ·
+  <a href="LICENSE">MIT</a> ·
   <a href="AGENTS.md#principles">📖 Principles</a>
 </p>
 
@@ -96,14 +97,38 @@ For a full review of a mixed case, start with [Workplace situation review](skill
 
 ![The author celebrates a fast patch. Qing finds duplicate ledger entries.](comics/en/05-rework.png)
 
+## What can this playbook help with?
+
+**The Workplace Playbook is a collection of 15 AI skills in English and Simplified Chinese for employees and managers.** Each skill gives an AI assistant instructions for working through a specific workplace question. The goal is to turn a confusing exchange into a timeline, a list of open questions and a practical next step. The examples feature fictional engineering teams. You can start with a few lines from a meeting, a handoff or a status update.
+
+- **For employees** · Check what you agreed to, document work that went unnoticed and draft a reply you can use in the next meeting.
+- **For managers** · Trace who made a decision, who cleared a blocker and who delivered the result before writing a review or correcting the record.
+
+**Try it with a fictional example**
+
+> I said “I’ll take a look” on Monday. Friday’s minutes list me as the owner. What did I agree to, and how can I clarify it?
+
+The minutes name you as owner. Your earlier message only confirms an offer to review. It’s unclear whether anyone agreed to a handoff in between.
+
+**Suggested reply** · “I agreed to review this on Monday. Can we confirm who owns delivery and when it’s due?”
+
+[Find the right skill](skills/workplace-skill-finder/SKILL.md) · [Review a situation](skills/workplace-situation-review/SKILL.md) · [Check what’s safe to share](skills/redaction-privacy-check/SKILL.md)
+
 <a id="start"></a>
 
 ## Quick start
 
+Choose one of the three options below. These commands give you a local copy.
+
+```sh
+git clone https://github.com/chzhangtud/workplace-playbook.git
+cd workplace-playbook
+```
+
 English is the default. Ask in Chinese for a Simplified Chinese response, or request either language explicitly.
 
 1. **Try a case here.** Open this repository in an assistant that reads [AGENTS.md](AGENTS.md). Paste the first chat block from the [failover case](examples/narrative.md).
-2. **Install a skill separately.** Copy any complete folder under [skills](skills/) into your host’s skill directory, such as `~/.codex/skills/` in this setup. Keep the folder name and start a new session. Both languages share one skill ID.
+2. **Install a skill separately.** Copy any complete folder under [skills](skills/) into your host’s skill directory, such as `~/.codex/skills/` for Codex. Keep the folder name and start a new session. Both languages share one skill ID.
 3. **Use a chat client.** Paste the skill instructions and then the redacted material. Keep message order, timestamps and version IDs. Attachment support depends on the client.
 
 ```text
@@ -112,4 +137,18 @@ $narrative-manipulation-detection I flagged a bug and my colleague presented my 
 $credit-and-blame-audit I’m the lead. The prototype closed and the code was rewritten. What credit can I substantiate for each engineer?
 ```
 
-The comics illustrate fictional cases and were created with AI assistance. The skills include no network or storage scripts. Your host determines processing and retention. Share only authorized, redacted material. This is collaboration support, not legal advice or an HR or management decision.
+## Privacy and limits
+
+Share only material you’re authorized to use with your assistant. Replace names with roles, remove credentials and internal links, and keep only the sequence and details needed to answer the question. The skills contain no networking or storage scripts. Your AI client determines where data is processed and how long it is kept.
+
+Check quotations, dates and proposed replies against the original record. The assistant cannot establish intent or make employment decisions. Its output is not legal advice. The cases are fictional and the comics were illustrated with AI assistance.
+
+## Feedback and contributions
+
+[Open an issue](https://github.com/chzhangtud/workplace-playbook/issues) with a fictional example, the skill you tried and what you expected. Keep real workplace records out of issues and pull requests.
+
+For a pull request, follow the [project guide](AGENTS.md#principles), update both languages and add a [behavioral check](evals/checks.md). Run `python evals/check_bilingual.py` from the repository root to check language pairs and links.
+
+## License
+
+[MIT License](LICENSE) · Copyright © 2026 chzhangtud
